@@ -1,0 +1,9 @@
+.env
+kiwoom_balance_raw.json
+__pycache__/
+*.pyc
+state/trade_log.jsonl
+state/trades.jsonl
+state/positions.paper.json
+state/positions.json.v1.bak
+state/positions.mock.json
